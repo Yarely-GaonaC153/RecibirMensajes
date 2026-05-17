@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "242178977889",
+    "project_id": "recibir-mensajes-b8cf9",
+    "storage_bucket": "recibir-mensajes-b8cf9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:242178977889:android:7dfedb4c5edcffc296fa20",
+        "android_client_info": {
+          "package_name": "com.example.recibirmensajes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3sVhSD5SuCcfsRcuWelhA0AqaX0qUR08"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
